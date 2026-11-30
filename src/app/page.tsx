@@ -255,6 +255,24 @@ const family: FamilyMember[] = [
 
 const alsoBuilt = [
   {
+    name: "FastFlow",
+    mark: "/mark-fastflow.svg",
+    tagline: "Fasting tracker for Garmin",
+    url: "https://www.fastflowapp.com/",
+  },
+  {
+    name: "DaInterval",
+    mark: "/mark-dainterval.svg",
+    tagline: "Zone 2 and interval workouts for Garmin",
+    url: "https://www.fastflowapp.com/dainterval",
+  },
+  {
+    name: "Zone 2 Calculator",
+    mark: "/mark-dainterval.svg",
+    tagline: "Free heart rate zone calculator",
+    url: "https://www.fastflowapp.com/tools/zone2-calculator",
+  },
+  {
     name: "SenseStamp",
     mark: "/mark-sensestamp.png",
     tagline: "Tamper-proof IoT event logging",
@@ -1223,7 +1241,7 @@ export default function Home() {
             Also built
           </h2>
           <p className="text-gray-500 text-sm mb-8 max-w-2xl">
-            Earlier products. Still up, no longer the focus.
+            Other products from DaSecure, outside the main line.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {alsoBuilt.map((p) => (
